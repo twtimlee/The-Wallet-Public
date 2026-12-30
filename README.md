@@ -4,7 +4,7 @@
 
 它會從你確認過的收支學習分類習慣，提前找出未來 **30 天**可能扣款不足的帳戶，還能用你的持股模擬 **1,000 條退休資產路徑**。這些運算都在自己的裝置上完成。
 
-這個頁面只介紹功能。完整版 App 已經可以使用，程式碼和安裝檔沒有公開，有興趣的話可以[聯絡我](https://github.com/twtimlee/The-Wallet-Public/issues/new)。
+這個頁面只介紹功能。完整版 App 已經可以使用，程式碼和安裝檔沒有公開，有興趣的話可以寄信聯絡我：[timlee@muse.ai](mailto:timlee@muse.ai)。
 
 ![The Wallet 的總覽、記帳與規劃畫面](https://raw.githubusercontent.com/twtimlee/The-Wallet-Public/images/preview.png)
 
@@ -78,7 +78,7 @@
 
 ## 聯絡
 
-對完整版有興趣，或想問功能怎麼運作，可以[開一則 Issue](https://github.com/twtimlee/The-Wallet-Public/issues/new)（需要 GitHub 帳號）。Issue 的內容所有人都看得到，請不要寫個人資料。
+對完整版有興趣，或想問功能怎麼運作，可以寄信到 [timlee@muse.ai](mailto:timlee@muse.ai)。
 
 ---
 
